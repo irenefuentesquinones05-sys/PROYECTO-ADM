@@ -978,6 +978,10 @@ body,
    IMAGEN DE PORTADA
 ===================================== */
 
+/* =====================================
+   IMAGEN DE PORTADA
+===================================== */
+
 .hero-bg-photo {
   position: absolute;
   inset: 0;
@@ -992,8 +996,8 @@ body,
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: contain;
-  object-position: center;
+  object-fit: cover;
+  object-position: center center;
 }
 
 /* =====================================
