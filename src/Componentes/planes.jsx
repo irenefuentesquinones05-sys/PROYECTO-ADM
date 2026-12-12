@@ -40,7 +40,7 @@ const PLANES = [
     nombre: 'Plan Básico',
     etiqueta: 'Básico',
     icono: '👤',
-    precio: 'Bs 90 / mes',
+    precio: 'Bs 100 / mes',
     popular: false,
     descripcion: 'Todo lo esencial para comenzar a trabajar.',
     beneficios: [
@@ -53,7 +53,7 @@ const PLANES = [
     nombre: 'Plan Estándar',
     etiqueta: 'Más elegido',
     icono: '🚛',
-    precio: 'Bs 400 / mes',
+    precio: 'Bs 450 / mes',
     popular: true,
     descripcion: 'Organiza tu transporte con herramientas avanzadas.',
     beneficios: [
@@ -66,7 +66,7 @@ const PLANES = [
     nombre: 'Plan Empresarial',
     etiqueta: 'Empresarial',
     icono: '🏢',
-    precio: 'Bs 1000 / mes',
+    precio: 'Bs 1500 / mes',
     popular: false,
     descripcion: 'Soluciones completas para grandes operaciones.',
     beneficios: [
